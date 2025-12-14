@@ -1,0 +1,26 @@
+{
+  "name": "backend-testing-lab-to-complete-eu",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand"
+  }
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.1.4"
+  }
+}
